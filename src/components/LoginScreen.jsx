@@ -55,7 +55,7 @@ function ShowcasePanel({ compact }) {
         <div style={{ background: GRAD_IGNITION }} className="h-8 w-8 rounded-md flex items-center justify-center">
           <Truck size={16} color={C.bg} />
         </div>
-        <span style={{ fontFamily: FONT_DISPLAY, color: C.text }} className="text-xl font-bold">VAHANA RAKSHA</span>
+        <span style={{ fontFamily: FONT_DISPLAY, color: C.text }} className="text-xl font-bold">FIXORA-GARAGE</span>
       </div>
 
       <div className="relative z-10 w-full max-w-sm">
@@ -323,7 +323,7 @@ export default function LoginScreen() {
           </div>
 
           <p style={{ color: C.textDim, fontFamily: FONT_MONO }} className="text-[10px] text-center mt-6">
-            By continuing you agree to Vahana Raksha's Terms & Privacy Policy.
+            By continuing you agree to FIXORA GARAGE's Terms & Privacy Policy.
           </p>
         </div>
       </div>
